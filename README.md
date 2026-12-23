@@ -35,3 +35,7 @@ PoetryDB does not preserve special visual layouts for every canonical poem, so h
 - add optional short reflections behind a user-provided free-tier Groq key
 - add a small static set of short prose pieces
 - add optional cross-device sync with Vercel KV
+
+## License
+
+MIT — see [LICENSE](LICENSE).
