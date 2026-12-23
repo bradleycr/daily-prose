@@ -2,6 +2,7 @@
   "name": "daily-prose",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "dev": "next dev",
     "icons": "node scripts/generate-icons.mjs",
